@@ -1,0 +1,379 @@
+/* =========================
+   COULEURS
+========================= */
+
+:root {
+  --fond: #f5f7f8;
+  --blanc: #ffffff;
+  --accent: #245b65;
+  --texte: #263238;
+  --bordure: #dce4e6;
+  --secondaire: #68777c;
+}
+
+/* =========================
+   GENERAL
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: var(--blanc);
+  padding: 25px;
+  border-bottom: 3px solid var(--accent);
+}
+
+.photo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+}
+
+.identite {
+  flex: 1;
+}
+
+.identite h1 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.identite h2 {
+  font-size: 17px;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.identite p {
+  font-size: 13px;
+  color: var(--secondaire);
+  margin-bottom: 3px;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* =========================
+   RECHERCHE DE STAGE
+========================= */
+
+.stage {
+  background: #eaf1f2;
+  color: var(--accent);
+  border-left: 4px solid var(--accent);
+  padding: 12px 20px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+/* =========================
+   STRUCTURE PRINCIPALE
+========================= */
+
+main {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+section {
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 5px;
+  padding: 22px;
+}
+
+section h2 {
+  color: var(--accent);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+}
+
+section h3 {
+  color: var(--accent);
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+section p {
+  margin-bottom: 12px;
+}
+
+article + article {
+  border-top: 1px solid var(--bordure);
+  margin-top: 18px;
+  padding-top: 18px;
+}
+
+.date {
+  color: var(--secondaire);
+  font-size: 13px;
+}
+
+/* =========================
+   OUTILS
+========================= */
+
+.outils {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.outils span {
+  background: #eaf1f2;
+  color: var(--accent);
+  border: 1px solid var(--bordure);
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* =========================
+   PROJETS
+========================= */
+
+.projets {
+  grid-column: 1 / -1;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  text-align: center;
+  padding: 30px 15px 10px;
+  font-size: 12px;
+  color: var(--secondaire);
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--blanc);
+  padding: 12px 22px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.bouton:hover {
+  background: #19444c;
+  text-decoration: none;
+}
+
+.citation {
+  font-style: italic;
+  margin-top: 20px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .identite h1 {
+    font-size: 26px;
+  }
+
+  .contact {
+    width: 100%;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  .stage {
+    text-align: center;
+  }
+}
+
+/* =========================
+   IMPRESSION PDF
+========================= */
+
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+@media print {
+  body {
+    background: white;
+    max-width: none;
+    padding: 0;
+    font-size: 9pt;
+    line-height: 1.4;
+  }
+
+  header {
+    flex-direction: row;
+    text-align: left;
+    padding: 10px;
+    gap: 15px;
+  }
+
+  .photo {
+    width: 70px;
+    height: 70px;
+  }
+
+  .identite h1 {
+    font-size: 20pt;
+  }
+
+  .identite h2 {
+    font-size: 11pt;
+  }
+
+  .identite p,
+  .contact,
+  .date {
+    font-size: 8pt;
+  }
+
+  .contact {
+    width: auto;
+  }
+
+  main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  section {
+    padding: 10px;
+    border-radius: 0;
+    break-inside: avoid;
+  }
+
+  section h2 {
+    font-size: 10pt;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+  }
+
+  section h3 {
+    font-size: 9pt;
+  }
+
+  section p {
+    margin-bottom: 6px;
+  }
+
+  li {
+    margin-bottom: 2px;
+  }
+
+  ul {
+    margin: 5px 0;
+  }
+
+  article + article {
+    margin-top: 8px;
+    padding-top: 8px;
+  }
+
+  .stage {
+    margin: 10px 0;
+    padding: 6px 10px;
+  }
+
+  .outils {
+    gap: 5px;
+    margin-bottom: 12px;
+  }
+
+  .outils span {
+    font-size: 8pt;
+    padding: 3px 6px;
+  }
+
+  .bouton {
+    background: none;
+    color: var(--accent);
+    padding: 0;
+    font-size: 9pt;
+  }
+
+  footer {
+    padding: 10px 0 0;
+    font-size: 8pt;
+  }
+
+  .citation {
+    margin-top: 8px;
+  }
+}
