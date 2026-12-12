@@ -1,84 +1,65 @@
-/* =========================
-   COULEURS
-========================= */
+/* ========================================
+   VARIABLES
+======================================== */
 
 :root {
-  --fond: #f5f7f8;
-  --blanc: #ffffff;
-  --accent: #245b65;
-  --texte: #263238;
-  --bordure: #dce4e6;
-  --secondaire: #68777c;
-  --jade: #187b69;
+  --primary: #164650;
+  --secondary: #237c69;
+  --accent: #dcefe9;
+  --background: #edf2f4;
+  --white: #ffffff;
+  --text: #26363d;
+  --muted: #596970;
+  --border: #dce4e7;
 }
 
-/* =========================
-   GENERAL
-========================= */
+/* ========================================
+   RESET
+======================================== */
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background: var(--fond);
-  color: var(--texte);
-  max-width: 1100px;
-  margin: auto;
-  padding: 30px;
+  margin: 0;
+  padding: 30px 20px;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 15px;
-  line-height: 1.6;
+  line-height: 1.5;
 }
 
-h1,
-h2,
-h3,
-p {
-  margin-top: 0;
+/* ========================================
+   CONTENEUR PRINCIPAL
+======================================== */
+
+.cv {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 35px 40px;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
 }
 
-a {
-  color: var(--accent);
-  text-decoration: none;
-}
+/* ========================================
+   EN-TÊTE
+======================================== */
 
-a:hover {
-  text-decoration: underline;
-}
-
-ul {
-  padding-left: 20px;
-}
-
-li {
-  margin-bottom: 5px;
-}
-
-li::marker {
-  color: var(--accent);
-}
-
-/* =========================
-   HEADER
-========================= */
-
-header {
+.header {
   display: flex;
+  justify-content: space-between;
   align-items: center;
   gap: 25px;
-  background: var(--blanc);
-  padding: 25px;
-  border-bottom: 3px solid var(--accent);
-}
-
-.photo {
-  width: 120px;
-  height: 120px;
-  flex-shrink: 0;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 3px solid var(--accent);
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--primary);
 }
 
 .identite {
@@ -86,443 +67,509 @@ header {
   min-width: 0;
 }
 
-.identite h1 {
-  font-size: 30px;
-  margin-bottom: 5px;
+.eyebrow {
+  margin: 0 0 5px;
+  color: var(--secondary);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
 }
 
-.identite h2 {
-  font-size: 17px;
-  color: var(--accent);
-  margin-bottom: 10px;
+h1 {
+  margin: 0;
+  color: var(--primary);
+  font-size: clamp(28px, 5vw, 42px);
+  line-height: 1.15;
 }
 
-.identite p {
-  font-size: 13px;
-  color: var(--secondaire);
-  margin-bottom: 3px;
+.role {
+  margin: 6px 0;
+  color: var(--secondary);
+  font-size: 22px;
+  font-weight: bold;
 }
+
+.subtitle {
+  margin: 4px 0 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ========================================
+   PHOTO
+======================================== */
+
+.portrait {
+  width: 125px;
+  height: 125px;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 3px solid var(--secondary);
+}
+
+/* ========================================
+   CONTACT
+======================================== */
 
 .contact {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
   font-size: 13px;
   overflow-wrap: anywhere;
 }
 
-/* =========================
-   BOUTONS INTERACTIFS
-========================= */
+.contact p {
+  margin: 3px 0;
+}
 
-.bouton {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--accent);
-  color: var(--blanc);
-  padding: 11px 16px;
-  border: none;
-  border-radius: 6px;
-  font-family: inherit;
-  font-size: 13px;
-  font-weight: 600;
-  text-align: center;
+a {
+  color: var(--primary);
   text-decoration: none;
-  cursor: pointer;
-  transition:
-    background-color 0.3s,
-    transform 0.3s;
 }
 
-.github-btn {
-  background-color: #24292f;
+a:hover {
+  color: var(--secondary);
+  text-decoration: underline;
 }
 
-.linkedin-btn {
-  background-color: #0a66c2;
-}
+/* ========================================
+   BOUTONS
+======================================== */
 
-.pdf-btn {
-  background-color: var(--jade);
-}
-
-.bouton:hover {
-  background-color: var(--accent);
-  color: white;
-  text-decoration: none;
-  transform: translateY(-2px);
-}
-
-.bouton:focus-visible {
-  outline: 3px solid var(--jade);
-  outline-offset: 3px;
-}
-
-/* =========================
-   RECHERCHE DE STAGE
-========================= */
-
-.stage {
-  background: #eaf1f2;
-  color: var(--accent);
-  border-left: 4px solid var(--accent);
-  padding: 12px 20px;
-  margin: 20px 0;
-  font-weight: bold;
-}
-
-/* =========================
-   STRUCTURE PRINCIPALE
-========================= */
-
-main {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: 20px;
-}
-
-section {
-  background: var(--blanc);
-  border: 1px solid var(--bordure);
-  border-radius: 5px;
-  padding: 22px;
-  min-width: 0;
-}
-
-section h2 {
-  color: var(--accent);
-  font-size: 16px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  border-bottom: 1px solid var(--accent);
-  padding-bottom: 8px;
-  margin-bottom: 18px;
-}
-
-section h3 {
-  color: var(--accent);
-  font-size: 15px;
-  margin-bottom: 8px;
-}
-
-section p {
-  margin-bottom: 12px;
-}
-
-article + article {
-  border-top: 1px solid var(--bordure);
-  margin-top: 18px;
-  padding-top: 18px;
-}
-
-.date {
-  color: var(--secondaire);
-  font-size: 13px;
-}
-
-/* =========================
-   OUTILS
-========================= */
-
-.outils {
+.cv-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 25px;
+  margin: 20px 0;
 }
 
-.outils span {
-  background: #eaf1f2;
-  color: var(--accent);
-  border: 1px solid var(--bordure);
-  padding: 6px 12px;
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 6px;
+  background: var(--primary);
+  color: var(--white);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--secondary);
+  color: var(--white);
+  text-decoration: none;
+}
+
+.btn-print {
+  background: var(--secondary);
+}
+
+.btn-print:hover {
+  background: var(--primary);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   RECHERCHE DE STAGE
+======================================== */
+
+.stage {
+  margin: 16px 0;
+  padding: 12px 15px;
+  background: var(--accent);
+  border-left: 4px solid var(--secondary);
   border-radius: 4px;
+  color: var(--primary);
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ========================================
+   SECTIONS
+======================================== */
+
+section {
+  margin: 20px 0;
+}
+
+h2 {
+  margin: 0 0 8px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--border);
+  color: var(--primary);
+  font-size: 17px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+h3 {
+  margin: 4px 0;
+  color: var(--secondary);
+  font-size: 14px;
+}
+
+p {
+  margin: 5px 0;
+}
+
+.muted {
+  color: var(--muted);
   font-size: 13px;
 }
 
-/* =========================
-   PROJETS
-========================= */
-
-.projets {
-  grid-column: 1 / -1;
+ul {
+  margin: 8px 0;
+  padding-left: 20px;
 }
 
-.projet-phare {
-  background-color: #f0f7f5;
-  border-left: 4px solid var(--jade);
+li {
+  margin: 4px 0;
+}
+
+li::marker {
+  color: var(--secondary);
+}
+
+/* ========================================
+   COMPÉTENCES
+======================================== */
+
+.competences {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.competence {
+  min-width: 0;
+  padding: 12px;
+  background: #f4f7f8;
+  border-left: 3px solid var(--secondary);
   border-radius: 4px;
-  padding: 20px;
 }
 
-.projet-phare h3 {
-  color: var(--jade);
-  font-size: 18px;
+.competence p {
+  margin: 4px 0;
+  font-size: 14px;
 }
 
-.projet-phare strong {
-  color: var(--accent);
+/* ========================================
+   PROJET PHARE
+======================================== */
+
+.project {
+  padding: 16px;
+  background: #f4f8f7;
+  border: 1px solid var(--border);
+  border-radius: 6px;
 }
 
-/* =========================
-   EXPERIENCES
-========================= */
-
-.experience article h3 {
-  margin-bottom: 5px;
-}
-
-.experience article ul {
-  margin-top: 8px;
-}
-
-/* =========================
-   FOOTER
-========================= */
+/* ========================================
+   DEVISE
+======================================== */
 
 footer {
-  text-align: center;
-  padding: 30px 15px 10px;
-  font-size: 12px;
-  color: var(--secondaire);
-}
-
-.footer-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 20px;
-}
-
-.citation {
-  font-style: italic;
-  font-weight: 600;
-  font-size: 16px;
-  color: var(--accent);
   margin-top: 20px;
+  padding-top: 12px;
+  border-top: 2px solid var(--primary);
+  color: var(--primary);
+  text-align: center;
+  font-size: 15px;
+  font-style: italic;
+  font-weight: bold;
 }
 
-/* =========================
-   RESPONSIVE TABLETTE
-========================= */
-
-@media screen and (max-width: 1000px) {
-  header {
-    flex-wrap: wrap;
-  }
-
-  .contact {
-    width: 100%;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-  }
-}
-
-/* =========================
-   RESPONSIVE GSM
-========================= */
+/* ========================================
+   RESPONSIVE — TABLETTE
+======================================== */
 
 @media screen and (max-width: 768px) {
+
   body {
     padding: 15px;
   }
 
-  header {
-    flex-direction: column;
-    text-align: center;
+  .cv {
+    padding: 25px;
+  }
+
+  .header {
     gap: 15px;
   }
 
-  .identite h1 {
-    font-size: 26px;
+  .portrait {
+    width: 100px;
+    height: 100px;
   }
 
-  .identite h2 {
-    font-size: 15px;
+  .role {
+    font-size: 19px;
+  }
+
+}
+
+/* ========================================
+   RESPONSIVE — SMARTPHONE
+======================================== */
+
+@media screen and (max-width: 540px) {
+
+  body {
+    padding: 0;
+    font-size: 14px;
+  }
+
+  .cv {
+    padding: 20px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .header {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+
+  .portrait {
+    width: 105px;
+    height: 105px;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  .role {
+    font-size: 18px;
+  }
+
+  .subtitle {
+    font-size: 12px;
   }
 
   .contact {
-    width: 100%;
+    font-size: 12px;
+  }
+
+  .cv-actions {
     flex-direction: column;
   }
 
-  .contact .bouton {
+  .btn {
     width: 100%;
   }
 
-  main {
+  .competences {
     grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  section {
-    padding: 18px;
   }
 
   .stage {
-    text-align: center;
+    font-size: 13px;
   }
 
-  .footer-actions {
-    flex-direction: column;
+  h2 {
+    font-size: 15px;
   }
 
-  .footer-actions .bouton {
-    width: 100%;
+  .project {
+    padding: 12px;
   }
 
-  .citation {
-    font-size: 14px;
-  }
 }
 
-/* =========================
-   IMPRESSION PDF
-========================= */
+/* ========================================
+   FORMAT PAPIER A4
+======================================== */
 
 @page {
   size: A4 portrait;
   margin: 10mm;
 }
 
+/* ========================================
+   IMPRESSION — UNE SEULE PAGE
+======================================== */
+
 @media print {
-  * {
-    print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
-  }
 
+  html,
   body {
-    background: white;
-    max-width: none;
-    padding: 0;
-    font-size: 9pt;
-    line-height: 1.3;
-  }
-
-  header {
-    flex-direction: row;
-    text-align: left;
-    padding: 8px;
-    gap: 12px;
-    break-inside: avoid;
-  }
-
-  .photo {
-    width: 70px;
-    height: 70px;
-  }
-
-  .identite h1 {
-    font-size: 20pt;
-  }
-
-  .identite h2 {
-    font-size: 11pt;
-  }
-
-  .identite p,
-  .contact,
-  .date {
-    font-size: 8pt;
-  }
-
-  .contact {
     width: auto;
-    gap: 4px;
-  }
-
-  main {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  section {
-    padding: 10px;
-    border-radius: 0;
-  }
-
-  article {
-    break-inside: avoid;
-  }
-
-  section h2 {
-    font-size: 10pt;
-    margin-bottom: 8px;
-    padding-bottom: 4px;
-    break-after: avoid;
-  }
-
-  section h3 {
-    font-size: 9pt;
-    break-after: avoid;
-  }
-
-  section p {
-    margin-bottom: 6px;
-  }
-
-  li {
-    margin-bottom: 2px;
-  }
-
-  ul {
-    margin: 5px 0;
-  }
-
-  article + article {
-    margin-top: 8px;
-    padding-top: 8px;
-  }
-
-  .stage {
-    margin: 10px 0;
-    padding: 6px 10px;
-  }
-
-  .outils {
-    gap: 5px;
-    margin-bottom: 12px;
-  }
-
-  .outils span {
-    font-size: 8pt;
-    padding: 3px 6px;
-  }
-
-  .projet-phare {
-    padding: 10px;
-  }
-
-  .projet-phare h3 {
-    font-size: 11pt;
-  }
-
-  .contact .bouton {
-    background: none;
-    color: var(--accent);
+    margin: 0;
     padding: 0;
-    font-size: 8pt;
-    text-align: left;
-    justify-content: flex-start;
+    background: white;
+    color: #26363d;
+    font-size: 9.5pt;
+    line-height: 1.25;
+
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
-  .contact .pdf-btn,
-  .footer-actions {
+  .cv {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  /* Suppression des boutons sur le PDF */
+
+  .cv-actions {
     display: none !important;
   }
 
-  footer {
-    padding: 10px 0 0;
-    font-size: 8pt;
+  /* En-tête compact */
+
+  .header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4mm;
+    padding-bottom: 2mm;
+    border-bottom: 1.5pt solid var(--primary);
+    text-align: left;
   }
 
-  .citation {
-    margin-top: 8px;
-    font-size: 10pt;
+  .portrait {
+    width: 25mm;
+    height: 25mm;
+    border-width: 1.5pt;
   }
+
+  .eyebrow {
+    font-size: 7.5pt;
+    margin: 0 0 1mm;
+  }
+
+  h1 {
+    font-size: 23pt;
+    line-height: 1.1;
+  }
+
+  .role {
+    font-size: 13pt;
+    margin: 1mm 0;
+  }
+
+  .subtitle {
+    font-size: 9pt;
+    margin: 1mm 0;
+  }
+
+  .contact {
+    font-size: 8.5pt;
+  }
+
+  .contact p {
+    margin: 0.5mm 0;
+  }
+
+  /* Stage */
+
+  .stage {
+    margin: 2mm 0;
+    padding: 2mm;
+    font-size: 9pt;
+  }
+
+  /* Sections compactes */
+
+  section {
+    margin: 2.5mm 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  h2 {
+    margin: 0 0 1mm;
+    padding-bottom: 0.7mm;
+    font-size: 10.5pt;
+    letter-spacing: 0.3px;
+    break-after: avoid;
+  }
+
+  h3 {
+    font-size: 9.5pt;
+    margin: 0.5mm 0;
+    break-after: avoid;
+  }
+
+  p {
+    margin: 0.8mm 0;
+    orphans: 2;
+    widows: 2;
+  }
+
+  .muted {
+    font-size: 8.5pt;
+  }
+
+  ul {
+    margin: 1mm 0;
+    padding-left: 4mm;
+  }
+
+  li {
+    margin: 0.7mm 0;
+  }
+
+  /* Compétences sur deux colonnes */
+
+  .competences {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5mm;
+  }
+
+  .competence {
+    padding: 1.5mm 2mm;
+    border-radius: 0;
+    break-inside: avoid;
+  }
+
+  .competence p {
+    font-size: 9pt;
+    margin: 0.5mm 0;
+  }
+
+  /* Projet phare */
+
+  .project {
+    padding: 2mm;
+    border-radius: 0;
+  }
+
+  /* Liens */
+
+  a {
+    color: var(--primary);
+    text-decoration: none;
+  }
+
+  /* Devise */
+
+  footer {
+    margin-top: 2.5mm;
+    padding-top: 2mm;
+    font-size: 10pt;
+    break-inside: avoid;
+  }
+
 }
