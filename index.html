@@ -3,37 +3,84 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CV - Morgane Potenza</title>
+
+    <meta
+      name="description"
+      content="CV de Morgane Potenza, développeuse web en formation à l'IFAPME, orientée Full-Stack et à la recherche d'un stage."
+    />
+
+    <title>Morgane Potenza — Développeuse Web</title>
+
     <link rel="stylesheet" href="cv.css" />
   </head>
 
   <body>
-    <header>
-      <img
-        class="photo"
-        src="image/photo profil.png"
-        alt="Portrait de Morgane Potenza"
-      />
+    <main class="cv">
 
-      <div class="identite">
-        <h1>Morgane Potenza</h1>
-        <h2>Développeuse Web en formation</h2>
-        <p>Front-End · Initiation Back-End · Objectif Full-Stack</p>
-        <p>En reconversion professionnelle</p>
-        <p>7350 - Région de Mons, Belgique</p>
-      </div>
+      <!-- EN-TÊTE -->
 
-      <div class="contact">
-        <a href="mailto:potenzamorgan@hotmail.com">
-          potenzamorgan@hotmail.com
-        </a>
+      <header class="header">
+        <div class="identite">
+          <p class="eyebrow">
+            RECONVERSION PROFESSIONNELLE
+          </p>
 
-        <a href="tel:+32470338886">
-          +32 470 33 88 86
-        </a>
+          <h1>Morgane Potenza</h1>
+
+          <p class="role">
+            Développeuse web en formation
+          </p>
+
+          <p class="subtitle">
+            Front-End · Initiation Back-End · Objectif Full-Stack
+          </p>
+
+          <div class="contact">
+            <p>Région de Mons, Belgique</p>
+
+            <p>
+              <a href="mailto:potenzamorgan@hotmail.com">
+                potenzamorgan@hotmail.com
+              </a>
+              ·
+              <a href="tel:+32470338886">
+                +32 470 33 88 86
+              </a>
+            </p>
+
+            <p>
+              <a
+                href="https://github.com/monidev9683"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub : monidev9683
+              </a>
+              ·
+              <a
+                href="https://www.linkedin.com/in/morgane-potenza-660308308/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn : Morgane Potenza
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <img
+          class="portrait"
+          src="image/photo-profil.jpg"
+          alt="Portrait de Morgane Potenza"
+        />
+      </header>
+
+      <!-- BOUTONS INTERACTIFS -->
+
+      <nav class="cv-actions" aria-label="Liens professionnels">
 
         <a
-          class="bouton github-btn"
+          class="btn"
           href="https://github.com/monidev9683"
           target="_blank"
           rel="noopener noreferrer"
@@ -42,7 +89,7 @@
         </a>
 
         <a
-          class="bouton linkedin-btn"
+          class="btn"
           href="https://www.linkedin.com/in/morgane-potenza-660308308/"
           target="_blank"
           rel="noopener noreferrer"
@@ -51,20 +98,21 @@
         </a>
 
         <button
-          class="bouton pdf-btn"
+          class="btn btn-print"
           type="button"
           onclick="window.print()"
         >
           Télécharger en PDF / Imprimer
         </button>
+
+      </nav>
+
+      <!-- RECHERCHE DE STAGE -->
+
+      <div class="stage">
+        Recherche de stage non rémunéré
+        · 250 heures · Dès janvier 2027
       </div>
-    </header>
-
-    <div class="stage">
-      Recherche de stage non rémunéré — 250 heures — Dès janvier 2027
-    </div>
-
-    <main>
 
       <!-- PROFIL -->
 
@@ -72,408 +120,174 @@
         <h2>Profil</h2>
 
         <p>
-          Actuellement en formation en développement web Front-End
-          à l'IFAPME, je poursuis une reconversion professionnelle
-          avec une ambition : devenir développeuse Full-Stack.
-        </p>
-
-        <p>
-          En parallèle de ma formation, je développe mes compétences
-          en autonomie à travers mes recherches, mes expérimentations
-          et la réalisation de projets personnels intégrant le
-          back-end et l'intelligence artificielle.
-        </p>
-
-        <p>
-          Je pratique le développement assisté par l'intelligence
-          artificielle, notamment le <strong>vibe coding</strong>,
-          dans une véritable démarche d'apprentissage.
-        </p>
-
-        <p>
-          Ma démarche ne se limite pas à de simples copier-coller :
-          je questionne, j'analyse, je teste et je corrige afin
-          de comprendre la logique du code et de gagner
-          progressivement en autonomie.
-        </p>
-
-        <p>
-          Curieuse, persévérante et rigoureuse, je souhaite rejoindre
-          une équipe, contribuer à ses projets et continuer à
-          développer mes compétences.
+          Développeuse web en formation, orientée Full-Stack,
+          je pratique le vibe coding pour accélérer mon
+          apprentissage et explorer de nouvelles technologies.
+          Curieuse et persévérante, je cherche à comprendre
+          le code, à expérimenter et à résoudre les difficultés
+          rencontrées. Chaque obstacle est une occasion de
+          progresser.
         </p>
       </section>
 
-      <!-- COMPETENCES -->
+      <!-- COMPÉTENCES TECHNIQUES -->
 
       <section>
-        <h2>Mes compétences techniques</h2>
+        <h2>Compétences techniques</h2>
 
-        <h3>Front-End</h3>
+        <div class="competences">
 
-        <ul>
-          <li>HTML5 et CSS3</li>
-          <li>Flexbox et Grid Layout</li>
-          <li>Responsive Design</li>
-          <li>Création de formulaires</li>
-          <li>JavaScript — apprentissage en cours</li>
-        </ul>
+          <div class="competence">
+            <h3>Front-End</h3>
+            <p>
+              HTML5, CSS3, Flexbox, Grid, responsive design,
+              formulaires, JavaScript en apprentissage.
+            </p>
+          </div>
 
-        <h3>Back-End — Initiation</h3>
+          <div class="competence">
+            <h3>Back-End &amp; bases de données</h3>
+            <p>
+              Initiation à PHP, Node.js, Express, SQL,
+              PostgreSQL, Supabase et API REST.
+            </p>
+          </div>
 
-        <ul>
-          <li>Node.js et Express</li>
-          <li>PHP</li>
-          <li>Création et utilisation de routes API REST</li>
-          <li>Communication Front-End / Back-End</li>
-          <li>Authentification des utilisateurs</li>
-          <li>Variables d'environnement</li>
-        </ul>
+          <div class="competence">
+            <h3>Intelligence artificielle</h3>
+            <p>
+              Vibe coding, intégration d'API OpenAI,
+              expérimentation, analyse et compréhension
+              du code généré.
+            </p>
+          </div>
 
-        <h3>Bases de données et sécurité</h3>
+          <div class="competence">
+            <h3>Environnement de développement</h3>
+            <p>
+              VS Code, Git, GitHub, npm, MAMP,
+              FileZilla et DevTools.
+            </p>
+          </div>
 
-        <ul>
-          <li>Supabase et PostgreSQL</li>
-          <li>Initiation au SQL</li>
-          <li>Création de tables et relations</li>
-          <li>Politiques de sécurité RLS</li>
-          <li>Isolation des données utilisateurs</li>
-          <li>Gestion des permissions et des accès</li>
-        </ul>
-
-        <h3>Intelligence artificielle</h3>
-
-        <ul>
-          <li>Intégration de l'API OpenAI</li>
-          <li>Développement assisté par IA</li>
-          <li>Vibe coding</li>
-          <li>Prototypage d'un assistant vocal</li>
-          <li>Web Speech API</li>
-          <li>Analyse et compréhension du code généré</li>
-        </ul>
-      </section>
-
-      <!-- FORMATIONS -->
-
-      <section>
-        <h2>Formations</h2>
-
-        <article>
-          <h3>Développement Web Front-End</h3>
-
-          <p>Centre de formation IFAPME</p>
-          <p>Braine-le-Comte, Hainaut</p>
-          <p class="date">2026 - 2028 · En cours</p>
-
-          <p>
-            Apprentissage du développement web, de la programmation
-            et de la conception d'interfaces responsive.
-          </p>
-        </article>
-
-        <article>
-          <h3>Apprentissage autonome</h3>
-
-          <p class="date">2026 - En cours</p>
-
-          <ul>
-            <li>Documentation technique</li>
-            <li>OpenClassrooms</li>
-            <li>Tutoriels et recherches personnelles</li>
-            <li>Exploration du développement Back-End</li>
-            <li>Réalisation de projets pratiques</li>
-            <li>Expérimentation et résolution de problèmes</li>
-          </ul>
-        </article>
-      </section>
-
-      <!-- OUTILS ET QUALITES -->
-
-      <section>
-        <h2>Mes outils</h2>
-
-        <div class="outils">
-          <span>Visual Studio Code</span>
-          <span>Git</span>
-          <span>GitHub</span>
-          <span>npm</span>
-          <span>Node.js</span>
-          <span>Supabase</span>
-          <span>PostgreSQL</span>
-          <span>MAMP</span>
-          <span>Chrome DevTools</span>
-          <span>Firefox DevTools</span>
-          <span>ChatGPT</span>
-          <span>Claude</span>
         </div>
+      </section>
 
-        <h2>Mes qualités</h2>
+      <!-- PROJET PERSONNEL CONFIDENTIEL -->
+
+      <section class="project">
+        <h2>Projet phare — Développement Full-Stack</h2>
+
+        <h3>
+          Application web collaborative intégrant l'IA
+        </h3>
+
+        <p class="muted">
+          Projet personnel confidentiel · Prototype en cours
+          de développement
+        </p>
 
         <ul>
-          <li>Curiosité intellectuelle</li>
-          <li>Persévérance et détermination</li>
-          <li>Autonomie</li>
-          <li>Rigueur</li>
-          <li>Créativité</li>
-          <li>Esprit critique</li>
-          <li>Esprit d'équipe</li>
-          <li>Sens de l'écoute</li>
-          <li>Adaptabilité</li>
-          <li>Capacité d'apprentissage</li>
+          <li>
+            Conception d'interfaces web responsive et
+            développement de fonctionnalités interactives.
+          </li>
+
+          <li>
+            Premières intégrations back-end avec Node.js,
+            Express et routes API.
+          </li>
+
+          <li>
+            Configuration de Supabase, PostgreSQL,
+            authentification et politiques de sécurité RLS.
+          </li>
+
+          <li>
+            Intégration de l'API OpenAI et prototypage
+            d'un assistant vocal avec Web Speech API.
+          </li>
+
+          <li>
+            Tests fonctionnels, débogage et sécurisation
+            progressive des données.
+          </li>
         </ul>
-
-        <h3>Mes méthodes de travail</h3>
-
-        <ul>
-          <li>Tests fonctionnels</li>
-          <li>Débogage et correction des erreurs</li>
-          <li>Recherche de solutions</li>
-          <li>Analyse des choix techniques</li>
-          <li>Apprentissage par l'expérimentation</li>
-        </ul>
       </section>
 
-      <!-- PROJETS PERSONNELS -->
-
-      <section class="projets">
-        <h2>Projets personnels</h2>
-
-        <article class="projet-phare">
-          <h3>Projet phare — Développement Full-Stack</h3>
-
-          <p>
-            <strong>
-              Application web collaborative intégrant
-              l'intelligence artificielle
-            </strong>
-          </p>
-
-          <p class="date">
-            Projet personnel confidentiel · Prototype en cours
-            de développement
-          </p>
-
-          <p>
-            Conception et prototypage d'une application web
-            collaborative me permettant d'explorer les différentes
-            composantes du développement Full-Stack.
-          </p>
-
-          <ul>
-            <li>
-              Conception d'interfaces web responsive et interactives.
-            </li>
-
-            <li>
-              Développement assisté d'un serveur avec Node.js et Express.
-            </li>
-
-            <li>
-              Création et utilisation de routes API REST.
-            </li>
-
-            <li>
-              Configuration d'une base de données relationnelle
-              PostgreSQL avec Supabase.
-            </li>
-
-            <li>
-              Mise en place de l'authentification des utilisateurs.
-            </li>
-
-            <li>
-              Exploration des permissions et des politiques
-              de sécurité RLS.
-            </li>
-
-            <li>
-              Intégration de l'API OpenAI et expérimentation
-              de fonctionnalités d'intelligence artificielle.
-            </li>
-
-            <li>
-              Prototypage d'un assistant vocal avec reconnaissance
-              et synthèse de la parole.
-            </li>
-
-            <li>
-              Tests fonctionnels, débogage et sécurisation
-              progressive des données.
-            </li>
-          </ul>
-
-          <p>
-            Ce projet constitue un véritable terrain d'apprentissage
-            dans lequel je confronte mes connaissances à des
-            problématiques techniques concrètes.
-          </p>
-        </article>
-
-        <article>
-          <h3>CV numérique interactif</h3>
-
-          <p>
-            Conception et développement d'un CV en ligne en HTML
-            et CSS, adapté aux ordinateurs, tablettes et smartphones.
-          </p>
-
-          <p>
-            Intégration de liens interactifs, d'une version
-            imprimable au format A4 et publication sur GitHub Pages.
-          </p>
-        </article>
-
-        <article>
-          <h3>To-Do List Arcade</h3>
-
-          <p>
-            Création d'une interface ludique destinée aux enfants,
-            permettant de visualiser leurs missions quotidiennes
-            et de favoriser leur autonomie.
-          </p>
-
-          <p>Réalisation en HTML et CSS.</p>
-        </article>
-
-        <article>
-          <h3>Échappée Libre</h3>
-
-          <p>
-            Conception d'une interface de préparation de road trips
-            intégrant un formulaire complet avec des champs de saisie,
-            des listes déroulantes, des boutons radio et des cases
-            à cocher.
-          </p>
-
-          <p>
-            Création de différentes identités visuelles à partir
-            d'une même structure HTML.
-          </p>
-
-          <p class="date">Projet en cours</p>
-        </article>
-      </section>
-
-      <!-- EXPERIENCES PROFESSIONNELLES -->
-
-      <section class="experience">
-        <h2>Expériences professionnelles</h2>
-
-        <article>
-          <h3>Audi Brussels</h3>
-
-          <p class="date">2017 - 2025</p>
-
-          <p>Opératrice polyvalente en production automobile.</p>
-
-          <ul>
-            <li>Production automobile</li>
-            <li>Contrôle qualité</li>
-            <li>Préparation de commandes</li>
-            <li>Conduite de chariot élévateur</li>
-            <li>Respect des procédures</li>
-            <li>Polyvalence et travail en équipe</li>
-          </ul>
-        </article>
-
-        <article>
-          <h3>Représentation du personnel</h3>
-
-          <ul>
-            <li>Écoute et accompagnement</li>
-            <li>Médiation et résolution de conflits</li>
-            <li>Dialogue avec la direction</li>
-            <li>Participation aux réunions</li>
-            <li>Recherche de solutions collectives</li>
-          </ul>
-        </article>
-
-        <article>
-          <h3>Indépendante — Gestion d'un snack</h3>
-
-          <ul>
-            <li>Gestion et organisation</li>
-            <li>Relation clientèle</li>
-            <li>Autonomie et responsabilités</li>
-          </ul>
-        </article>
-
-        <article>
-          <h3>Autres expériences industrielles</h3>
-
-          <p>
-            22 ans de carrière industrielle au total, durant lesquels
-            j'ai développé ma rigueur, mon adaptabilité, mon sens
-            des responsabilités et mon esprit d'équipe.
-          </p>
-        </article>
-      </section>
-
-      <!-- LANGUES ET CENTRES D'INTERET -->
+      <!-- AUTRES PROJETS -->
 
       <section>
-        <h2>Langues</h2>
+        <h2>Autres réalisations</h2>
 
         <p>
-          <strong>Français :</strong> langue maternelle.
+          <strong>CV numérique :</strong>
+          site responsive et imprimable.
+          <strong>To-Do List Arcade :</strong>
+          interface ludique.
+          <strong>Échappée Libre :</strong>
+          formulaire de préparation de road trips.
         </p>
-
-        <p>
-          <strong>Anglais :</strong> notions de base,
-          compréhension écrite.
-        </p>
-
-        <h2>Centres d'intérêt</h2>
-
-        <ul>
-          <li>Nouvelles technologies et intelligence artificielle</li>
-          <li>Lecture et documentaires</li>
-          <li>Cinéma et séries</li>
-          <li>Road trips</li>
-          <li>Sport en salle</li>
-          <li>Musique</li>
-          <li>Culture et apprentissage continu</li>
-        </ul>
       </section>
+
+      <!-- FORMATION -->
+
+      <section>
+        <h2>Formation</h2>
+
+        <h3>
+          Développeuse web Front-End — IFAPME
+        </h3>
+
+        <p class="muted">
+          2026–2028 · Braine-le-Comte
+        </p>
+
+        <p>
+          Formation en cours, complétée par un apprentissage
+          autonome du back-end et la réalisation de projets
+          concrets.
+        </p>
+      </section>
+
+      <!-- EXPÉRIENCE PROFESSIONNELLE -->
+
+      <section>
+        <h2>Expérience professionnelle</h2>
+
+        <p>
+          22 ans d'expérience industrielle, dont 8 chez
+          Audi Brussels : production, logistique, contrôle
+          qualité et représentation du personnel
+          (médiation et dialogue avec la direction).
+        </p>
+      </section>
+
+      <!-- QUALITÉS ET LANGUES -->
+
+      <section>
+        <h2>Qualités et langues</h2>
+
+        <p>
+          Curiosité · Persévérance · Autonomie · Rigueur
+          · Esprit d'équipe
+        </p>
+
+        <p>
+          <strong>Français :</strong> langue maternelle
+          · <strong>Anglais :</strong> notions de base
+        </p>
+      </section>
+
+      <!-- DEVISE PERSONNELLE -->
+
+      <footer>
+        <p>
+          « Mon niveau d’aujourd’hui est mon point
+          de départ de demain. »
+        </p>
+      </footer>
 
     </main>
-
-    <footer>
-      <div class="footer-actions">
-
-        <a
-          class="bouton github-btn"
-          href="https://github.com/monidev9683"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Découvrez mes projets sur GitHub
-        </a>
-
-        <a
-          class="bouton linkedin-btn"
-          href="https://www.linkedin.com/in/morgane-potenza-660308308/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Retrouvez-moi sur LinkedIn
-        </a>
-
-        <button
-          class="bouton pdf-btn"
-          type="button"
-          onclick="window.print()"
-        >
-          Télécharger en PDF / Imprimer
-        </button>
-
-      </div>
-
-      <p class="citation">
-        « Mon niveau d'aujourd'hui est mon point de départ de demain. »
-      </p>
-
-      <p>© 2026 — Morgane Potenza</p>
-    </footer>
   </body>
 </html>
